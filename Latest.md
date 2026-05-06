@@ -1,9 +1,13 @@
 # Latest Autobuilds
 
-[linux64-lgpl-audio](https://github.com/Xiragi/FFmpeg-Audio-Builds/releases/download/autobuild-2026-05-03-07-08/ffmpeg-N-124316-g4a2b643646-linux64-lgpl-audio.tar.xz)
+[linux64-lgpl-audio](https://github.com/Xiragi/FFmpeg-Audio-Builds/releases/download/autobuild-2026-05-06-21-19/ffmpeg-master-latest-linux64-lgpl-audio.tar.xz)
 
-[linuxarm64-lgpl-audio](https://github.com/Xiragi/FFmpeg-Audio-Builds/releases/download/autobuild-2026-05-03-07-08/ffmpeg-N-124316-g4a2b643646-linuxarm64-lgpl-audio.tar.xz)
+[linuxarm64-lgpl-audio](https://github.com/Xiragi/FFmpeg-Audio-Builds/releases/download/autobuild-2026-05-06-21-19/ffmpeg-master-latest-linuxarm64-lgpl-audio.tar.xz)
 
-[win64-lgpl-audio](https://github.com/Xiragi/FFmpeg-Audio-Builds/releases/download/autobuild-2026-05-03-07-08/ffmpeg-N-124316-g4a2b643646-win64-lgpl-audio.zip)
+[macos64-lgpl-audio](https://github.com/Xiragi/FFmpeg-Audio-Builds/releases/download/autobuild-2026-05-06-21-19/ffmpeg-master-latest-macos64-lgpl-audio.tar.xz)
 
-[winarm64-lgpl-audio](https://github.com/Xiragi/FFmpeg-Audio-Builds/releases/download/autobuild-2026-05-03-07-08/ffmpeg-N-124316-g4a2b643646-winarm64-lgpl-audio.zip)
+[macosarm64-lgpl-audio](https://github.com/Xiragi/FFmpeg-Audio-Builds/releases/download/autobuild-2026-05-06-21-19/ffmpeg-master-latest-macosarm64-lgpl-audio.tar.xz)
+
+[win64-lgpl-audio](https://github.com/Xiragi/FFmpeg-Audio-Builds/releases/download/autobuild-2026-05-06-21-19/ffmpeg-master-latest-win64-lgpl-audio.zip)
+
+[winarm64-lgpl-audio](https://github.com/Xiragi/FFmpeg-Audio-Builds/releases/download/autobuild-2026-05-06-21-19/ffmpeg-master-latest-winarm64-lgpl-audio.zip)
